@@ -27,7 +27,7 @@
         "datePublished": "2026-09-29",
         "description": "整理一般可水洗衣物常見污漬的處理原則、洗標提醒與資料來源。",
         "inLanguage": "zh-Hant",
-        "dateModified": "2026-09-30",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": "https://dsf430-stack.github.io/myfirstproject/stain-removal-guide.html",
         "publisher": {
           "@type": "Organization",
@@ -82,6 +82,8 @@
         .nav { padding:14px 16px; }
         .table-wrap { margin-left:-2px; margin-right:-2px; }
       }
+      /* 浮動 LINE 按鈕僅手機顯示（與首頁 .mobile-cta 的 ≤820px 斷點一致）：頁尾浮動按鈕以 inline position:fixed 寫入，桌機寬度時隱藏。 */
+      @media(min-width:821px) { a[style*="position:fixed"] { display:none !important; } }
     </style>
   </head>
   <body>
@@ -95,6 +97,7 @@
       <article>
         <h1>衣服沾到醬油、口紅、血漬、咖啡或油漬，怎麼處理？</h1>
         <p class="intro">以下整理一般<strong>可水洗衣物</strong>的去漬文字步驟，方便快速查找。污漬能否完全去除，會受布料、染色、污漬新舊和先前處理方式影響，無法保證每件都能完全洗淨。</p>
+        <p><a href="https://line.me/ti/p/~gov1977" target="_blank" rel="noopener" style="display:inline-block;padding:12px 22px;border-radius:10px;background:#06c755;color:#fff;text-decoration:none;font-weight:700">LINE 詢問意嘉行（ID：gov1977）</a></p>
         <aside class="notice">
           <strong>先看洗標：</strong>先用不明顯處測試清潔劑是否褪色。絲、羊毛、只能乾洗或有特殊塗層的布料，請依洗標交由專業人員處理。診所、長照等機構用布品或大量血污布品，應依機構感染管制與布品處理流程，不要直接套用一般家用步驟。
         </aside>
@@ -220,8 +223,14 @@
           <li><a href="https://www.cleaninginstitute.org/cleaning-tips/holiday-cleaning/holiday-stains" target="_blank" rel="noopener">美國清潔協會（ACI）：咖啡、茶、紅酒與油脂類污漬處理建議</a></li>
           <li><a href="https://site.extension.uga.edu/textiles/care/stain-removal/remove-stains-from-blood/" target="_blank" rel="noopener">美國喬治亞大學 Cooperative Extension：血漬處理與注意事項</a></li>
         </ul>
+        <h2>店裡毛巾、床巾量大洗不完，可以問意嘉行</h2>
+        <p>如果診所、醫美、長照、髮廊、SPA、復健等店家固定有大量毛巾、衣服、床單床巾要清洗與烘乾，可先看<a href="kaohsiung-commercial-laundry.html">高雄商用洗衣與到府收送</a>或<a href="tainan-commercial-laundry.html">台南商用洗衣與到府收送</a>，再提供品項、數量、地區與洗滌頻率，<a href="https://line.me/ti/p/~gov1977" target="_blank" rel="noopener">用 LINE 詢問意嘉行（ID：gov1977）</a>，由意嘉行確認是否適合安排。</p>
         <a class="back" href="index.html">回到意嘉行首頁 →</a>
       </article>
     </main>
+    <footer style="max-width:1050px;margin:auto;padding:28px 22px;border-top:1px solid #dbe5ea;color:#17324a;line-height:1.8">
+      <p><strong>意嘉行｜高雄・台南大量洗衣與毛巾送洗</strong><br />店裡毛巾／床巾量大洗不完？提供品項、數量、地區、頻率，<a href="https://line.me/ti/p/~gov1977" target="_blank" rel="noopener">用 LINE 問意嘉行（ID：gov1977）</a>。<br />地址：高雄市三民區鼎金後路13號｜服務時間 08:00–18:00｜LINE ID：gov1977<br />營業日請出發前先透過 LINE 確認。</p>
+    </footer>
+    <a href="https://line.me/ti/p/~gov1977" target="_blank" rel="noopener" aria-label="用 LINE 詢問意嘉行" style="position:fixed;right:16px;bottom:16px;z-index:50;display:inline-block;padding:12px 18px;border-radius:999px;background:#06c755;color:#fff;text-decoration:none;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.25)">LINE 詢問意嘉行</a>
   </body>
 </html>

@@ -118,3 +118,11 @@ main a {
   object-fit: cover;
   border-radius: 18px;
 }
+
+/* 浮動 LINE 按鈕僅手機顯示（與首頁 .mobile-cta 的 ≤820px 斷點一致）：
+   各頁浮動按鈕以 inline position:fixed 寫在頁尾，桌機寬度時隱藏。 */
+@media (min-width: 821px) {
+  a[style*="position:fixed"] {
+    display: none !important;
+  }
+}

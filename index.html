@@ -128,6 +128,12 @@
         letter-spacing: -.045em;
         margin: 12px 0 22px;
       }
+      .hero h2 {
+        font-size: 22px;
+        line-height: 1.5;
+        margin: 0 0 14px;
+        color: #3e5b6e;
+      }
       .hero p {
         font-size: 19px;
         max-width: 690px;
@@ -456,6 +462,11 @@
         "url": "https://line.me/ti/p/~gov1977",
         "availableLanguage": "zh-Hant"
       },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "opens": "08:00",
+        "closes": "18:00"
+      },
       "knowsAbout": [
         "洗毛巾",
         "毛巾送洗",
@@ -589,6 +600,14 @@
             "@type": "Answer",
             "text": "服務時間為 08:00 至 18:00。地址是高雄市三民區鼎金後路13號；營業日請先透過 LINE 確認。"
           }
+        },
+        {
+          "@type": "Question",
+          "name": "商用洗衣和一般家庭洗衣有什麼不同？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "商用需求通常更重視固定數量、週期、布品分類與持續供應。意嘉行會先依布品種類、數量、材質與頻率確認是否適合安排。"
+          }
         }
       ]
     }
@@ -611,12 +630,14 @@
       <div class="wrap hero-grid">
         <div>
           <div class="eyebrow">高雄・台南｜洗衣收送</div>
-          <h1>每天洗不完的毛巾、衣服，<br />交給意嘉行。</h1>
+          <h1>高雄台南大量洗毛巾、洗衣服、床單床巾到府收送｜意嘉行</h1>
+          <h2>每天洗不完的毛巾、衣服，交給意嘉行。</h2>
           <p>
             高雄、台南洗毛巾、洗衣服、床單床巾大量送洗與收送。診所、醫美、護理之家、長照、髮廊、SPA、復健，以及每天都有大量衣物要處理的店家與機構，都可以直接詢問。
           </p>
           <div class="actions">
-            <a class="btn" href="#contact">詢問洗衣需求</a
+            <a class="btn line" href="https://line.me/ti/p/~gov1977" target="_blank" rel="noopener">LINE 詢問意嘉行（ID：gov1977）</a
+            ><a class="btn" href="#contact">詢問洗衣需求</a
             ><a class="btn alt" href="#industries">查看服務對象</a>
           </div>
           <div class="trust-row" aria-label="服務重點">
@@ -693,7 +714,7 @@
             <div class="body">
               <h3>烘乾服務</h3>
               <p>
-                依布品材質與實際需求判斷適合的烘乾方式，不以單一條件套用所有布品。
+                烘乾方式會依毛巾、床單床巾、衣服等布品材質與實際狀況判斷，不以單一條件套用所有布品；是否適合高溫烘乾，依實際布品確認，不承諾特定溫度。
               </p>
             </div>
           </article>
@@ -822,35 +843,6 @@
           </article>
         </div>
       </section>
-      <section class="section need" id="geo">
-        <div class="wrap">
-          <div class="head">
-            <h2>高雄大量洗毛巾、洗衣服常見問題</h2>
-            <p>
-              以下直接回答洗毛巾、洗衣服、床單床巾送洗時最常遇到的問題。
-            </p>
-          </div>
-          <div class="answer">
-            <strong>高雄哪裡可以洗診所或醫美大量毛巾？</strong
-            >意嘉行提供高雄地區商用洗衣與毛巾、布品清洗服務。診所、醫美、髮廊、SPA
-            等若有固定大量毛巾，可提供品項、約略數量、地區與洗滌頻率詢問。
-          </div>
-          <div class="answer">
-            <strong>商用洗衣和一般家庭洗衣有什麼不同？</strong
-            >商用需求通常更重視固定數量、週期、布品分類與持續供應。意嘉行會先依布品種類、數量、材質與頻率確認是否適合安排。
-          </div>
-          <div class="answer">
-            <strong>台南也可以詢問嗎？</strong
-            >可以。目前網站標示主要服務範圍包含高雄市與台南市，實際安排可依所在地區與洗滌量確認。
-          </div>
-        </div>
-      </section>
-      <section class="section wrap" id="everyday-search">
-        <div class="head"><h2>你可能正在找這些洗衣服務</h2><p>不用知道「商用洗衣」這個名稱，直接照你平常會問的方式找就可以。</p></div>
-        <div class="answer"><strong>店裡每天很多毛巾洗不完？</strong><p>髮廊、SPA、醫美、診所等大量毛巾，可依每天或每週使用量詢問固定送洗。</p></div>
-        <div class="answer"><strong>床單、床巾可以一起送洗嗎？</strong><p>可以先把毛巾、床單、床巾與衣服分項整理數量，再提供材質與使用情況詢問。</p></div>
-        <div class="answer"><strong>高雄、台南哪裡可以大量洗衣服？</strong><p>意嘉行主要處理店家與機構固定、大量洗衣需求；請提供所在地區、洗什麼、數量及多久洗一次。</p></div>
-      </section>
       <section class="section wrap" id="service-details">
         <div class="head">
           <h2>洗衣交件快嗎？有提供收送嗎？</h2>
@@ -890,23 +882,23 @@
           <details open>
             <summary>意嘉行提供哪些商用洗衣服務？</summary>
             <p>
-              目前提供商用洗衣、毛巾與布品清洗、烘乾相關服務；其他可洗滌布品也可先詢問。
+              意嘉行提供商用洗衣、毛巾與布品清洗及烘乾相關服務，固定、大量或特殊布品需求可先提供品項、數量、地區與頻率詢問。
             </p>
           </details>
           <details>
             <summary>高雄診所或醫美可以送洗毛巾與布品嗎？</summary>
             <p>
-              可以先詢問。請提供毛巾、床巾或其他布品的種類、約略數量、所在地區與多久洗一次。
+              可以先詢問。診所、醫美、復健等機構可提供毛巾、床巾或其他可洗滌布品的種類、數量、頻率與所在地區，由意嘉行確認是否適合安排。
             </p>
           </details>
           <details>
             <summary>服務範圍在哪裡？</summary>
-            <p>目前主要服務範圍為高雄市與台南市。</p>
+            <p>目前網站標示主要服務高雄市與台南市。</p>
           </details>
           <details>
             <summary>大量毛巾可以固定週期送洗嗎？</summary>
             <p>
-              可以先提供每次約略數量、洗滌頻率與所在地區，由意嘉行確認是否適合安排。
+              可以先提供每次約略數量、洗滌頻率、布品種類與所在地區詢問固定週期安排。
             </p>
           </details>
           <details>
@@ -914,7 +906,7 @@
             <p>不一定。不同材質可能需要不同條件，會依實際布品需求判斷。</p>
           </details>
           <details>
-            <summary>洗衣交件快嗎？</summary>
+            <summary>一般洗衣要多久可以完成？</summary>
             <p>交件迅速；實際完成時間依品項、數量與當次安排確認，可先透過 LINE 詢問。</p>
           </details>
           <details>
@@ -922,8 +914,12 @@
             <p>意嘉行在高雄市、台南市有提供到府收送；實際可服務區域、布品種類、數量與洗滌頻率，請先詢問確認。</p>
           </details>
           <details>
-            <summary>意嘉行地址和服務時間是什麼？</summary>
-            <p>地址是高雄市三民區鼎金後路13號，服務時間為 08:00–18:00；營業日請出發前先透過 LINE 確認。</p>
+            <summary>意嘉行營業時間和地址在哪裡？</summary>
+            <p>服務時間為 08:00 至 18:00。地址是高雄市三民區鼎金後路13號；營業日請先透過 LINE 確認。</p>
+          </details>
+          <details>
+            <summary>商用洗衣和一般家庭洗衣有什麼不同？</summary>
+            <p>商用需求通常更重視固定數量、週期、布品分類與持續供應。意嘉行會先依布品種類、數量、材質與頻率確認是否適合安排。</p>
           </details>
         </div>
       </section>
@@ -977,6 +973,15 @@
   <p>診所、醫美、長照、髮廊、洗髮店、SPA、復健，以及其他每天或每週會累積大量毛巾、衣服、床單床巾的店家與機構，都可以詢問固定清洗與收送。</p>
 </section>
 </main>
-    <footer>© 意嘉行｜高雄・台南大量洗衣與毛巾送洗｜統一編號 36916858｜<a href="sitemap.xml">網站地圖</a></footer>
+    <footer>
+      <p>© 意嘉行｜高雄・台南大量洗衣與毛巾送洗｜統一編號 36916858</p>
+      <p>地址：高雄市三民區鼎金後路13號｜服務時間 08:00–18:00｜LINE ID：gov1977</p>
+      <p><a class="btn line" href="https://line.me/ti/p/~gov1977" target="_blank" rel="noopener">LINE 詢問意嘉行（ID：gov1977）</a></p>
+      <p><a href="sitemap.xml">網站地圖</a></p>
+    </footer>
+    <div class="mobile-cta">
+      <a class="primary" href="https://line.me/ti/p/~gov1977" target="_blank" rel="noopener">LINE 詢問意嘉行</a>
+      <a class="secondary" href="#contact">詢問洗衣需求</a>
+    </div>
   </body>
 </html>

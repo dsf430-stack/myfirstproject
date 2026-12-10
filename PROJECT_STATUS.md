@@ -1,12 +1,19 @@
 # 意嘉行 SEO/GEO 專案狀態
 
-- 更新時間：2026-11-25（台灣時間）
+- 更新時間：2026-12-10（台灣時間）
 - Source of Truth：GitHub `dsf430-stack/myfirstproject` 的 `main` + 本檔
 - 網站：https://dsf430-stack.github.io/myfirstproject/
 - 最新已驗證網站程式 commit：`201377a5d0a72a632a085d0dc9510be2f1238193`；其後 main 的提交為接力規則與 checkpoint 文件更新。
 - Pages 部署：run `36789414029` **SUCCESS**
 - SEO evidence integration：run `36789414271` **SUCCESS**；不是失敗。Crawl4AI 初始安裝時間較長，但安裝、上游測試、live crawl、Jev 與 Action Engine 都完成。
 - 永久 checkpoint：`tools/seo-evidence/yao_geo/checkpoints/2026-10-01/`
+
+## 2026-12-10 修復紀錄（收尾／驗收）
+
+- 改了什麼：首頁 H1 改為「高雄台南大量洗毛巾、洗衣服、床單床巾到府收送｜意嘉行」（原口號改為 H2 副標）；三組 FAQ 合併為一組，可見 9 題＝JSON-LD FAQPage 9 題；LocalBusiness 補 openingHours 08:00–18:00（無 dayOfWeek）；補烘乾說明；首屏＋頁尾 LINE 按鈕＋手機浮動按鈕。五張服務頁（clinic、aesthetic、longterm-care、salon-spa、rehab）補首屏＋頁尾 LINE CTA、浮動按鈕、統一頁尾；範例詢問句改為一鍵複製＋現有 LINE 連結；clinic 去復健內容、補「服務範圍在哪裡？」；salon-spa 新增 2 題 FAQ、rehab 新增 2 題。地區頁（高雄、台南）與兩指南頁補首屏＋頁尾 LINE、浮動按鈕、統一頁尾，修雙重編號、高雄 meta description、服務範圍澄清為只限高雄台南；兩指南頁文末加服務連結＋LINE 引導、表格已有 .table-wrap 橫向捲動；404 已擴充。sitemap 10 頁 lastmod 全數更新為 2026-12-10（含本次改動的 index 與五張服務頁）。浮動 LINE 按鈕統一為手機才顯示（與首頁 .mobile-cta 的 ≤820px 斷點一致）：service-pages.css 及兩指南頁各加一段 @media（min-width:821px）隱藏 inline position:fixed 浮動按鈕；此前除首頁外 9 頁桌機也會顯示浮動按鈕。
+- 未修什麼：未新增未經確認的價格、設備品牌、消毒／醫療級效果承諾、營業日；營業日仍維持「出發前先透過 LINE 確認」，未編造週幾營業；未寫溫度數字、未編造 PageSpeed 分數。hero-laundry.svg 經逐頁核實全站 11 頁零引用（hero 圖片實際用 hero-laundry.webp），建議刪除，但本次未刪，待 GitHub 操作時刪除。未改動 .github/workflows、tools/、business-development/ 的 pipeline 設定；未 push、未做任何需要 GitHub 帳號的操作。
+- 已知限制：根目錄 robots／sitemap 缺口無法由本 repo 修復（GitHub Pages 專案子路徑限制；Jev 以網域根目錄檢查造成的相關誤報已留 REVIEW，見下方）。PageSpeed 未實測、未編造分數。LINE 預填連結因格式未確認，改用一鍵複製＋現有 LINE 連結 https://line.me/ti/p/~gov1977。本地驗收僅以文字讀取逐頁核對（H1、LINE 連結、FAQ 題數、內部連結），未執行建置、測試或部署驗證；部署後仍須確認 Pages 部署與 live 頁面。
+- 驗收結果（2026-12-10）：11 頁每頁皆有 LINE 連結且 ID 均為 gov1977；每頁有且只有一個 H1；可見 FAQ 與 JSON-LD FAQ 題數：index 9＝9、clinic 3＝3、aesthetic 2＝2、longterm-care 3＝3、salon-spa 3＝3、rehab 4＝4、kaohsiung 6＝6、tainan 3＝3、stain-removal-guide 3＝3；laundry-ingredients-guide 無 FAQPage（僅 Article schema，不比對）；404 無 FAQ。內部連結皆指向 repo 內存在的頁面；未見亂碼或重複編號。惟高雄、台南頁可見 FAQ 題序與 JSON-LD 題序不同（題目集合一致，僅順序不同），未調整。
 
 ## DONE
 

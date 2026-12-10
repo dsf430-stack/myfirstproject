@@ -80,7 +80,24 @@
       @media(max-width:640px) {
         main { padding:28px 16px 44px; }
         .nav { padding:14px 16px; }
-        .table-wrap { margin-left:-2px; margin-right:-2px; }
+        /* 去漬對照表改直式卡片：桌機規則 table{min-width:760px} 在手機視窗
+           （約 360–430px）會把第 3、4 欄推出視窗外，且橫向捲軸無提示、
+           實際上等於被截斷。手機改為每列污漬一張卡片，不需橫滑；
+           欄標題以 td::before + nth-of-type 帶出，HTML 與內容完全不動。 */
+        .table-wrap { margin:0; border:0; overflow:visible; }
+        .table-wrap table { min-width:0; }
+        .table-wrap caption { display:block; border:1px solid var(--line); border-radius:12px; margin-bottom:14px; }
+        .table-wrap thead { position:absolute; width:1px; height:1px; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+        .table-wrap table, .table-wrap thead, .table-wrap tbody, .table-wrap tr, .table-wrap th, .table-wrap td { display:block; }
+        .table-wrap tr { border:1px solid var(--line); border-radius:12px; margin-bottom:14px; overflow:hidden; }
+        .table-wrap tr:last-child { margin-bottom:0; }
+        .table-wrap th, .table-wrap td { border:0; }
+        .table-wrap th[scope="row"] { background:var(--blue); font-size:17px; }
+        .table-wrap td { border-top:1px solid var(--line); }
+        .table-wrap td::before { display:block; margin-bottom:4px; font-size:14px; font-weight:800; color:#145a78; }
+        .table-wrap td:nth-of-type(1)::before { content:"先做什麼"; }
+        .table-wrap td:nth-of-type(2)::before { content:"後續步驟"; }
+        .table-wrap td:nth-of-type(3)::before { content:"避免與注意"; }
       }
       /* 浮動 LINE 按鈕僅手機顯示（與首頁 .mobile-cta 的 ≤820px 斷點一致）：頁尾浮動按鈕以 inline position:fixed 寫入，桌機寬度時隱藏。 */
       @media(min-width:821px) { a[style*="position:fixed"] { display:none !important; } }
@@ -97,7 +114,7 @@
       <article>
         <h1>衣服沾到醬油、口紅、血漬、咖啡或油漬，怎麼處理？</h1>
         <p class="intro">以下整理一般<strong>可水洗衣物</strong>的去漬文字步驟，方便快速查找。污漬能否完全去除，會受布料、染色、污漬新舊和先前處理方式影響，無法保證每件都能完全洗淨。</p>
-        <p><a href="https://line.me/ti/p/~gov1977" target="_blank" rel="noopener" style="display:inline-block;padding:12px 22px;border-radius:10px;background:#06c755;color:#fff;text-decoration:none;font-weight:700">LINE 詢問意嘉行（ID：gov1977）</a></p>
+        <p><a href="https://line.me/ti/p/~gov1977" target="_blank" rel="noopener" style="display:inline-block;padding:12px 22px;border-radius:10px;background:#007a33;color:#fff;text-decoration:none;font-weight:700">LINE 詢問意嘉行（ID：gov1977）</a></p>
         <aside class="notice">
           <strong>先看洗標：</strong>先用不明顯處測試清潔劑是否褪色。絲、羊毛、只能乾洗或有特殊塗層的布料，請依洗標交由專業人員處理。診所、長照等機構用布品或大量血污布品，應依機構感染管制與布品處理流程，不要直接套用一般家用步驟。
         </aside>
@@ -231,6 +248,6 @@
     <footer style="max-width:1050px;margin:auto;padding:28px 22px;border-top:1px solid #dbe5ea;color:#17324a;line-height:1.8">
       <p><strong>意嘉行｜高雄・台南大量洗衣與毛巾送洗</strong><br />店裡毛巾／床巾量大洗不完？提供品項、數量、地區、頻率，<a href="https://line.me/ti/p/~gov1977" target="_blank" rel="noopener">用 LINE 問意嘉行（ID：gov1977）</a>。<br />地址：高雄市三民區鼎金後路13號｜服務時間 08:00–18:00｜LINE ID：gov1977<br />營業日請出發前先透過 LINE 確認。</p>
     </footer>
-    <a href="https://line.me/ti/p/~gov1977" target="_blank" rel="noopener" aria-label="用 LINE 詢問意嘉行" style="position:fixed;right:16px;bottom:16px;z-index:50;display:inline-block;padding:12px 18px;border-radius:999px;background:#06c755;color:#fff;text-decoration:none;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.25)">LINE 詢問意嘉行</a>
+    <a href="https://line.me/ti/p/~gov1977" target="_blank" rel="noopener" aria-label="用 LINE 詢問意嘉行" style="position:fixed;right:16px;bottom:16px;z-index:50;display:inline-block;padding:12px 18px;border-radius:999px;background:#007a33;color:#fff;text-decoration:none;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.25)">LINE 詢問意嘉行</a>
   </body>
 </html>

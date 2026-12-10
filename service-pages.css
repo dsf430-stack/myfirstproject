@@ -25,9 +25,9 @@ nav {
 nav a {
   margin: 0;
 }
-nav .cta {
+.cta {
   margin-left: auto;
-  background: #06c755;
+  background: #007a33;
   color: #fff;
   padding: 8px 14px;
   border-radius: 999px;
@@ -67,7 +67,7 @@ main a {
 }
 .contact-cta a {
   display: inline-block;
-  background: #06c755;
+  background: #007a33;
   color: #fff;
   text-decoration: none;
   padding: 11px 20px;

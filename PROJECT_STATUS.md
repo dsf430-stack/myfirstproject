@@ -10,6 +10,8 @@
 
 ## 2026-12-10 修復紀錄（收尾／驗收）
 
+- 第二輪後續：首頁「關於意嘉行」段落 .head p 顏色由 #607685 改為 #40596b，提升該段在淺灰底上的對比度，待 PageSpeed 重跑確認無障礙分數。
+
 - 改了什麼：首頁 H1 改為「高雄台南大量洗毛巾、洗衣服、床單床巾到府收送｜意嘉行」（原口號改為 H2 副標）；三組 FAQ 合併為一組，可見 9 題＝JSON-LD FAQPage 9 題；LocalBusiness 補 openingHours 08:00–18:00（無 dayOfWeek）；補烘乾說明；首屏＋頁尾 LINE 按鈕＋手機浮動按鈕。五張服務頁（clinic、aesthetic、longterm-care、salon-spa、rehab）補首屏＋頁尾 LINE CTA、浮動按鈕、統一頁尾；範例詢問句改為一鍵複製＋現有 LINE 連結；clinic 去復健內容、補「服務範圍在哪裡？」；salon-spa 新增 2 題 FAQ、rehab 新增 2 題。地區頁（高雄、台南）與兩指南頁補首屏＋頁尾 LINE、浮動按鈕、統一頁尾，修雙重編號、高雄 meta description、服務範圍澄清為只限高雄台南；兩指南頁文末加服務連結＋LINE 引導、表格已有 .table-wrap 橫向捲動；404 已擴充。sitemap 10 頁 lastmod 全數更新為 2026-12-10（含本次改動的 index 與五張服務頁）。浮動 LINE 按鈕統一為手機才顯示（與首頁 .mobile-cta 的 ≤820px 斷點一致）：service-pages.css 及兩指南頁各加一段 @media（min-width:821px）隱藏 inline position:fixed 浮動按鈕；此前除首頁外 9 頁桌機也會顯示浮動按鈕。
 - 未修什麼：未新增未經確認的價格、設備品牌、消毒／醫療級效果承諾、營業日；營業日仍維持「出發前先透過 LINE 確認」，未編造週幾營業；未寫溫度數字、未編造 PageSpeed 分數。hero-laundry.svg 經逐頁核實全站 11 頁零引用（hero 圖片實際用 hero-laundry.webp），建議刪除，但本次未刪，待 GitHub 操作時刪除。未改動 .github/workflows、tools/、business-development/ 的 pipeline 設定；未 push、未做任何需要 GitHub 帳號的操作。
 - 已知限制：根目錄 robots／sitemap 缺口無法由本 repo 修復（GitHub Pages 專案子路徑限制；Jev 以網域根目錄檢查造成的相關誤報已留 REVIEW，見下方）。PageSpeed 未實測、未編造分數。PageSpeed 提到的快取生命週期問題（首頁約 85 KiB 資源）是 GitHub Pages 平台層的快取設定，無法由本 repo 的檔案修復，列為已知限制、未修，不得假裝已修。LINE 預填連結因格式未確認，改用一鍵複製＋現有 LINE 連結 https://line.me/ti/p/~gov1977。本地驗收僅以文字讀取逐頁核對（H1、LINE 連結、FAQ 題數、內部連結），未執行建置、測試或部署驗證；部署後仍須確認 Pages 部署與 live 頁面。
